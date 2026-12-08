@@ -1,0 +1,11 @@
+# dsh-mood-dm-watch —— 标准 DSH 插件自带的挂载声明
+#
+# 装上之后（任选其一）：
+#   dsh plugin --profile web add link:/path/to/mood-dm-watch
+#   dsh plugin --profile web add dsh-mood-dm-watch        # 发布到 npm 之后
+#
+# 也可以不用包安装，直接跑 ./install.sh（复制到 local-plugins 并写 profile 的 patch）。
+
+- insert:
+    - id: mood-dm-watch
+      name: dsh-mood-dm-watch
