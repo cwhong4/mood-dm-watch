@@ -92,10 +92,36 @@ B 站私信（bilibili-api 发 TEXT 消息）
 
 ## 需要什么
 
-1. **DSH**，并且装了 `dsh-feiyu-mood`，已经在设置里绑定了会话（没绑的话心情不会判定）
-2. **Python 3** + `bilibili-api-python`
-3. **B 站登录凭证**：`sessdata` / `bili_jct` / `buvid3` / `dedeuserid`（私信要用它发）
-4. **收件人的 UID**：你想让谁收到（一般是你自己）
+### 必须先装的插件：dsh-feiyu-mood
+
+心情值全从这里来。**没装它，这个插件读不到心情，一条也不会发。**
+
+- 仓库：**https://github.com/Yuuyuko-uu/dsh-feiyu-mood**
+- npm：**https://www.npmjs.com/package/dsh-feiyu-mood**
+
+```bash
+dsh plugin --profile web add dsh-feiyu-mood
+```
+
+装完还要在 DSH 里把「要按谁的对话判心情」的会话绑上（写进 `~/.dsh/feiyu-mood/config.json` 的 `slots[].sessions`）。没绑的话心情不会判定，本插件一直读到 0，就永远掷不中。
+
+### 其余
+
+2. **DSH 本体**：要能跑 `dsh --profile headless`（每次真要说话时会起一次模型）
+3. **Python 3** + `bilibili-api-python`（发私信用）
+4. **B 站登录凭证**：`sessdata` / `bili_jct` / `buvid3` / `dedeuserid`
+5. **收件人的 UID**：想让谁收到（一般是你自己）
+
+---
+
+## 一起装更好用的
+
+| 插件 | 管什么 | 下载 |
+|---|---|---|
+| **本插件** mood-dm-watch | 没事的时候，按心情找你说话 | 就在这 |
+| [dsh-dm-reply](https://github.com/cwhong4/dsh-dm-reply) | 收到私信 / 视频 @ 的时候回一句 | [Releases](https://github.com/cwhong4/dsh-dm-reply/releases) |
+
+一个管「主动想起你」，一个管「你来了就应声」。两个都只读同一个 B 站凭证，互不打架，可以一起装。
 
 ---
 
