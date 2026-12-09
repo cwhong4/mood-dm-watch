@@ -39,7 +39,7 @@ function pickPython() {
 const PY = pickPython()
 
 // 30 分钟一个窗口；窗口开始掷一次骰，心情多少点就是多少概率
-const WINDOW_MS = Number(process.env.MOOD_DM_WINDOW_MIN || 30) * 60_000
+const WINDOW_MS = Number(process.env.MOOD_DM_WINDOW_MIN || 45) * 60_000
 const TICK_MS = Number(process.env.MOOD_DM_TICK_MS || 60_000)
 const COOLDOWN = Number(process.env.MOOD_DM_COOLDOWN || 480) * 1000
 const DAILY = Number(process.env.MOOD_DM_DAILY || 48)
