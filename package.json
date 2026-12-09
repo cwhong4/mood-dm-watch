@@ -1,6 +1,6 @@
 {
   "name": "dsh-mood-dm-watch",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "DSH 插件：看住 dsh-feiyu-mood 的心情，按心情的概率用 B 站私信说一句话；对话也影响心情，说过的话记进当天日记。",
   "keywords": [
     "dsh",
