@@ -4,6 +4,23 @@
 
 喜欢的话加个星标哦。
 
+---
+
+## 心情从哪来
+
+| | 谁做的 | 在哪 |
+|---|---|---|
+| **心情本体** | [Yuuyuko-uu](https://github.com/Yuuyuko-uu) 写的 | [dsh-feiyu-mood](https://github.com/Yuuyuko-uu/dsh-feiyu-mood) · [npm](https://www.npmjs.com/package/dsh-feiyu-mood) |
+| **补丁：让它只跟着日记对话走** | 我加的 | [mood-diary-sync](https://github.com/cwhong4/mood-diary-sync) |
+
+`dsh-feiyu-mood` 本身靠绑定 DSH 会话来判心情。问题是每开一段新对话都要去设置里再勾一次，忘了勾，当天聊的那些就不进心情。
+
+装上 **mood-diary-sync** 之后就不一样了：它只认「标题被改成日期」的那几段会话——也就是当天的日记对话。新的一天自动接上，老的留着，不用重启，也不用你每天手动勾。
+
+所以接起来的顺序是：**日记里的对话 → 养出心情 → 心情决定什么时候想找你。**
+
+---
+
 不是定时播报数字。心情不直接说出口，只融在语气里：
 
 - 高兴的时候，会撒娇、分享、说想你
@@ -103,7 +120,9 @@ B 站私信（bilibili-api 发 TEXT 消息）
 dsh plugin --profile web add dsh-feiyu-mood
 ```
 
-装完还要在 DSH 里把「要按谁的对话判心情」的会话绑上（写进 `~/.dsh/feiyu-mood/config.json` 的 `slots[].sessions`）。没绑的话心情不会判定，本插件一直读到 0，就永远掷不中。
+装完还要把「按谁的对话判心情」的会话绑上（`~/.dsh/feiyu-mood/config.json` 的 `slots[].sessions`）。没绑的话心情不会判定，本插件一直读到 0，骰子永远掷不中。
+
+不想每天手动勾，就再装 [mood-diary-sync](https://github.com/cwhong4/mood-diary-sync) —— 它只认「标题改成日期」的会话，新的一天自动接上。
 
 ### 其余
 
