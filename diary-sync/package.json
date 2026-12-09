@@ -1,0 +1,15 @@
+{
+  "name": "dsh-mood-diary-sync",
+  "version": "0.1.0",
+  "description": "DSH 插件：让 dsh-feiyu-mood 只跟着「记忆对话」走 —— 标题被改成日期的那些会话自动加进绑定，心情从当天的日记里长出来。",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mood", "diary", "companion"],
+  "type": "module",
+  "main": "index.mjs",
+  "exports": { ".": "./index.mjs", "./package.json": "./package.json" },
+  "files": ["index.mjs", "daemon.mjs", "install.sh", "cordis.patch.yml", "README.md"],
+  "license": "MIT",
+  "author": "cwhong4",
+  "repository": { "type": "git", "url": "git+https://github.com/cwhong4/mood-diary-sync.git" },
+  "homepage": "https://github.com/cwhong4/mood-diary-sync#readme",
+  "engines": { "node": ">=22" }
+}
